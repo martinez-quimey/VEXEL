@@ -20,7 +20,9 @@ function Portafolio({ language }) {
 
     const categorias = [
         "todos",
-        ...new Set(portafolio.map((proyecto) => proyecto.categoria))
+        "branding",
+        "web",
+        "editorial"
     ];
 
     const proyectosFiltrados = portafolio.filter((proyecto) => {

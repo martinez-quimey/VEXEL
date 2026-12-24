@@ -1,3 +1,4 @@
+
 import { useState } from "react";
 import translations from "../Services/translations";
 import "../Styles/Navbar.css";
@@ -5,6 +6,7 @@ import marcas from "../Services/Marcas";
 
 function Navbar({ language, setLanguage }) {
     const [languageMenuOpen, setLanguageMenuOpen] = useState(false);
+    const [menuOpen, setMenuOpen] = useState(false);
 
     const text = translations[language].navbar;
 
@@ -13,22 +15,44 @@ function Navbar({ language, setLanguage }) {
         setLanguageMenuOpen(false);
     }
 
+    function closeMenu() {
+        setMenuOpen(false);
+    }
+
     return (
         <header className="navbar-container">
             <nav className="navbar">
 
-                <a href="#inicio" className="navbar__logo">
+                <a
+                    href="#inicio"
+                    className="navbar__logo"
+                    onClick={closeMenu}
+                >
                     VEXEL
                 </a>
 
-                <div className="navbar__links">
-                    <a href="#servicios">{text.servicios}</a>
-                    <a href="#portafolio">{text.portafolio}</a>
+                <div className={`navbar__links ${menuOpen ? "open" : ""}`}>
+                    <a href="#servicios" onClick={closeMenu}>
+                        {text.servicios}
+                    </a>
+
+                    <a href="#portafolio" onClick={closeMenu}>
+                        {text.portafolio}
+                    </a>
+
                     {marcas.length > 0 && (
-                        <a href="#clientes">{text.clientes}</a>
+                        <a href="#clientes" onClick={closeMenu}>
+                            {text.clientes}
+                        </a>
                     )}
-                    <a href="#proceso">{text.proceso}</a>
-                    <a href="#contacto">{text.contacto}</a>
+
+                    <a href="#proceso" onClick={closeMenu}>
+                        {text.proceso}
+                    </a>
+
+                    <a href="#contacto" onClick={closeMenu}>
+                        {text.contacto}
+                    </a>
                 </div>
 
                 <div className="navbar__language">
@@ -67,8 +91,10 @@ function Navbar({ language, setLanguage }) {
                 <button
                     className="navbar__menu-button"
                     aria-label={text.menu}
+                    aria-expanded={menuOpen}
+                    onClick={() => setMenuOpen(!menuOpen)}
                 >
-                    ☰
+                    {menuOpen ? "✕" : "☰"}
                 </button>
 
             </nav>

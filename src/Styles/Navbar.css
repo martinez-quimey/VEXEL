@@ -1,3 +1,4 @@
+
 :root {
     --bg: #FFCD6D;
     --bg-light: #FFE09E;
@@ -136,10 +137,37 @@
 @media (max-width: 768px) {
     .navbar {
         padding: 12px 18px;
+        position: relative;
     }
 
     .navbar__links {
         display: none;
+    }
+
+    /* Menú abierto */
+    .navbar__links.open {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+
+        position: absolute;
+        top: calc(100% + 12px);
+        left: 0;
+
+        width: 100%;
+        padding: 24px;
+
+        background: var(--white);
+        border: 2.5px solid var(--dark);
+        border-radius: 12px;
+        box-shadow: 5px 5px 0 var(--purple);
+
+        z-index: 100;
+    }
+
+    .navbar__links.open a {
+        font-size: 20px;
     }
 
     .navbar__menu-button {

@@ -1,8 +1,7 @@
-
 const portafolio = [
     {
         id: 1,
-        categoria: "identidad",
+        categoria: "branding",
 
         titulo: {
             es: "El Atril",
@@ -25,7 +24,7 @@ const portafolio = [
 
     {
         id: 2,
-        categoria: "packaging",
+        categoria: "editorial",
 
         titulo: {
             es: "HyperX",
@@ -48,7 +47,7 @@ const portafolio = [
 
     {
         id: 3,
-        categoria: "uxui",
+        categoria: "web",
 
         titulo: {
             es: "+Vida",

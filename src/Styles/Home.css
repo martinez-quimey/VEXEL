@@ -7,6 +7,9 @@
   letter-spacing: 0.1em;
   text-align: center;
 }
+.home-contenido {
+    padding-top: 20px;
+}
 html {
     scroll-behavior: smooth;
 }

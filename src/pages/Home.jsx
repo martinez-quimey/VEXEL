@@ -1,3 +1,4 @@
+
 import NavBar from "../components/NavBar";
 import Email from "../components/Email";
 import Services from "../components/Services";
@@ -8,25 +9,30 @@ import "../Styles/Home.css";
 
 export default function Home({ language, setLanguage }) {
     return (
-        <div>
+        <div id="inicio">
             <NavBar
                 language={language}
                 setLanguage={setLanguage}
             />
 
- 
-            <Services
-                language={language}
-            />
+            <div className="home-contenido">
+                <Services
+                    language={language}
+                />
+            </div>
+
             <Portafolio
                 language={language}
             />
+
             <Marcas
                 language={language}
             />
+
             <Proceso
                 language={language}
             />
+
             <Email
                 language={language}
             />
