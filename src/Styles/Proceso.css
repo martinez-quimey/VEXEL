@@ -1,0 +1,171 @@
+
+.proceso {
+    width: 100%;
+    max-width: 1152px;
+    margin: 0 auto;
+    padding: 80px 16px;
+    color: #23112B;
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+.proceso-contenedor {
+    width: 100%;
+    margin: 0 auto;
+}
+
+.proceso-encabezado {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 64px;
+}
+
+.proceso-etiqueta {
+    display: inline-block;
+    padding: 5px 20px;
+    background: #FFFFFF;
+    color: #23112B;
+    border: 2px solid #23112B;
+    border-radius: 999px;
+    box-shadow: 3px 3px 0 #4A235A;
+    font-family: 'Monomaniac One', sans-serif;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.proceso-encabezado h2 {
+    margin-top: 16px;
+    color: #23112B;
+    font-family: 'Monomaniac One', sans-serif;
+    font-size: clamp(40px, 6vw, 64px);
+    line-height: 1.1;
+    letter-spacing: 1px;
+    text-shadow: 3px 3px 0 #FFFFFF;
+}
+
+.proceso-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.proceso-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+    padding: 24px;
+    background: #FFFFFF;
+    color: #23112B;
+    border: 3px solid #23112B;
+    border-radius: 16px;
+    box-shadow: 6px 6px 0 #4A235A;
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.proceso-card:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 9px 9px 0 #D92684;
+}
+
+.proceso-nivel {
+    display: inline-block;
+    margin-bottom: 16px;
+    padding: 3px 12px;
+    background: #D92684;
+    color: #FFFFFF;
+    border: 2px solid #23112B;
+    border-radius: 8px;
+    font-family: 'Monomaniac One', sans-serif;
+    font-size: 14px;
+    letter-spacing: 0.7px;
+}
+
+.proceso-card:nth-child(2) .proceso-nivel {
+    background: #FFCD6D;
+    color: #23112B;
+}
+
+.proceso-card:nth-child(3) .proceso-nivel {
+    background: #4A235A;
+    color: #FFFFFF;
+}
+
+.proceso-card h3 {
+    margin-bottom: 10px;
+    color: #23112B;
+    font-family: 'Monomaniac One', sans-serif;
+    font-size: 30px;
+    line-height: 1.15;
+    letter-spacing: 0.5px;
+}
+
+.proceso-card p {
+    color: #4A235A;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.7;
+}
+
+.proceso-card.destacado {
+    background: #23112B;
+    color: #FFFFFF;
+    box-shadow: 6px 6px 0 #D92684;
+}
+
+.proceso-card.destacado:hover {
+    box-shadow: 9px 9px 0 #FF4BB0;
+}
+
+.proceso-card.destacado .proceso-nivel {
+    background: #FF4BB0;
+    color: #23112B;
+    border-color: #FFFFFF;
+}
+
+.proceso-card.destacado h3 {
+    color: #FFCD6D;
+}
+
+.proceso-card.destacado p {
+    color: #FFB3DC;
+}
+
+@media (max-width: 1000px) {
+    .proceso-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .proceso {
+        padding: 65px 16px;
+    }
+
+    .proceso-encabezado {
+        margin-bottom: 40px;
+    }
+
+    .proceso-encabezado h2 {
+        font-size: 43px;
+    }
+
+    .proceso-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .proceso-card {
+        padding: 24px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .proceso-card {
+        transition: none;
+    }
+}

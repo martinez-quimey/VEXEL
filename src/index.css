@@ -1,0 +1,98 @@
+
+@font-face {
+    font-family: "Monomaniac One";
+    src: url("./fonts/MonomaniacOne-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+    /* Colores VEXEL */
+    --bg: #FFCD6D;
+    --bg-light: #FFE09E;
+    --pink: #D92684;
+    --pink-bright: #FF4BB0;
+    --pink-soft: #FFB3DC;
+    --purple: #4A235A;
+    --dark: #23112B;
+    --white: #FFFFFF;
+
+    /* Fuentes */
+    --font-display: "Monomaniac One", sans-serif;
+    --font-body: "Monomaniac One", sans-serif;
+
+    font-family: var(--font-body);
+    color: var(--dark);
+    background-color: var(--bg);
+
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Configuración general */
+* {
+    box-sizing: border-box;
+    font-family: var(--font-body);
+}
+
+html {
+    min-width: 320px;
+    min-height: 100%;
+    width: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100vh;
+    height: auto;
+    width: 100%;
+
+    background-color: var(--bg);
+    font-family: var(--font-body);
+    color: var(--dark);
+
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+/* Contenedor principal de React */
+#root {
+    width: 100%;
+    min-height: 100vh;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Elementos de formulario */
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+/* Enlaces */
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Imágenes */
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* Selección de texto */
+::selection {
+    background-color: var(--pink);
+    color: var(--white);
+}
