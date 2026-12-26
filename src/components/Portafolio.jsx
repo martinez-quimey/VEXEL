@@ -22,7 +22,7 @@ function Portafolio({ language }) {
         "todos",
         "branding",
         "web",
-        "editorial"
+        "PACKAGING"
     ];
 
     const proyectosFiltrados = portafolio.filter((proyecto) => {

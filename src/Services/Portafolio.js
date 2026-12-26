@@ -24,7 +24,7 @@ const portafolio = [
 
     {
         id: 2,
-        categoria: "editorial",
+        categoria: "PACKAGING",
 
         titulo: {
             es: "HyperX",

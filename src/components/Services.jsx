@@ -48,8 +48,8 @@ function Servicios({ language }) {
         },
         {
             numero: "04",
-            titulo: text.elementos.estrategiaDigital.titulo,
-            descripcion: text.elementos.estrategiaDigital.descripcion,
+            titulo: text.elementos.MotionGraphics.titulo,
+            descripcion: text.elementos.MotionGraphics.descripcion,
             etiquetas: ["CONSULTORÍA", "CAMPAÑAS"],
             icono: (
                 <svg viewBox="0 0 24 24" fill="none">

@@ -102,8 +102,10 @@
     max-width: 450px;
     margin: 0 auto;
     color: #4A235A;
-    font-size: 16px;
-    line-height: 1.5;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 18px;
+    letter-spacing: 0.4px;
+    line-height: 1.6;
 }
 
 /* Formulario */

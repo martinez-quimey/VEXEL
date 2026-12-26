@@ -17,9 +17,9 @@ const translations = {
                     titulo: "Contenido & Social Media",
                     descripcion: "Templates dinámicos, carruseles y dirección visual para Instagram, TikTok y campañas que generan conversación real."
                 },
-                estrategiaDigital: {
-                    titulo: "Estrategia Digital",
-                    descripcion: "Análisis de mercado, posicionamiento de marca y planificación de campañas para hacer crecer tu negocio con objetivos claros."
+                MotionGraphics: {
+                    titulo: "Motion Graphics & Animación",
+                    descripcion: "Animaciones 2D, keyframes, microinteracciones y piezas en movimiento para dar vida a tu marca con ritmo y fluidez."
                 },
                 packaging: {
                     titulo: "Packaging & Editorial",
@@ -56,7 +56,7 @@ const translations = {
                     titulo: "Content & Social Media",
                     descripcion: "Dynamic templates, carousels and visual direction for Instagram, TikTok and campaigns that generate real engagement."
                 },
-                estrategiaDigital: {
+                MotionGraphics: {
                     titulo: "Digital Strategy",
                     descripcion: "Market research, brand positioning and campaign planning to grow your business with clear objectives."
                 },

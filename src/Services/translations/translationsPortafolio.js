@@ -4,7 +4,7 @@ const translations = {
 
         portafolio: {
             etiqueta: "ARCHIVO DE PROYECTOS",
-            titulo: "PORTFOLIO",
+            titulo: "PORTAFOLIO",
             consultar: "CONSULTAR PROYECTO",
             sinProyectos: "Todavía no hay proyectos en esta categoría.",
 
@@ -12,7 +12,7 @@ const translations = {
                 todos: "TODOS",
                 branding: "BRANDING",
                 web: "DESARROLLO WEB",
-                editorial: "EDITORIAL"
+                PACKAGING: "PACKAGING"
             }
         },
   
@@ -31,7 +31,7 @@ const translations = {
                 todos: "ALL",
                 branding: "BRANDING",
                 web: "WEB DEVELOPMENT",
-                editorial: "EDITORIAL"
+                PACKAGING: "PACKAGING"
             }
         },
 
