@@ -48,6 +48,8 @@ html {
 }
 
 body {
+    position: relative;
+
     margin: 0;
     min-width: 320px;
     min-height: 100vh;
@@ -62,8 +64,53 @@ body {
     overflow-y: auto;
 }
 
+/* Ilustración decorativa: Monitor */
+body::before {
+    content: "";
+    position: absolute;
+
+    top: 35vh;
+    right: 4vw;
+
+    width: 180px;
+    height: 180px;
+
+    background-image: url("./assets/monitor.svg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+
+    opacity: 0.18;
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* Ilustración decorativa: Teclas de deshacer */
+body::after {
+    content: "";
+    position: absolute;
+
+    top: 125vh;
+    left: 4vw;
+
+    width: 160px;
+    height: 160px;
+
+    background-image: url("./assets/undo-keys.svg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+
+    opacity: 0.18;
+    pointer-events: none;
+    z-index: 0;
+}
+
 /* Contenedor principal de React */
 #root {
+    position: relative;
+    z-index: 1;
+
     width: 100%;
     min-height: 100vh;
     height: auto;
@@ -95,4 +142,21 @@ img {
 ::selection {
     background-color: var(--pink);
     color: var(--white);
+}
+
+/* Adaptación para celulares */
+@media (max-width: 768px) {
+    body::before {
+        width: 110px;
+        height: 110px;
+        right: -15px;
+        opacity: 0.12;
+    }
+
+    body::after {
+        width: 100px;
+        height: 100px;
+        left: -15px;
+        opacity: 0.12;
+    }
 }

@@ -1,6 +1,6 @@
 
 import marcas from "../Services/Marcas";
-import translations from "../Services/translations";
+import translations from "../Services/translations/translationsMarcas";
 
 import "../Styles/Marcas.css";
 

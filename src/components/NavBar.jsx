@@ -1,6 +1,6 @@
 
 import { useState } from "react";
-import translations from "../Services/translations";
+import translations from "../Services/translations/translationsNavbar.js";
 import "../Styles/Navbar.css";
 import marcas from "../Services/Marcas";
 

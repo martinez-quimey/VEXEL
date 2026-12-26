@@ -1,7 +1,7 @@
 
 import { useState } from "react";
 import { sendContact } from "../Services/Contact";
-import translations from "../Services/translations";
+import translations from "../Services/translations/translationsEmail";
 import "../Styles/Email.css";
 
 function Email({ language }) {

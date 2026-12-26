@@ -1,0 +1,87 @@
+const translations = {
+    es: {
+        timeout: "El servidor tardó demasiado en responder. Intentá nuevamente.",
+        conexion: "No se pudo conectar con Cloudflare. Comprobá tu conexión o intentá más tarde.",
+        cors: "No se pudo completar la conexión con la API. Puede haber un problema de configuración CORS.",
+        ruta: "La ruta de contacto no existe. Revisá la configuración del backend.",
+        metodo: "El servidor no permite este tipo de solicitud.",
+        limite: "Se enviaron demasiadas solicitudes. Esperá un momento antes de volver a intentar.",
+        datos: "Los datos enviados no son válidos. Revisá los campos del formulario.",
+        tamano: "La solicitud supera el tamaño permitido.",
+        noAutorizado: "La solicitud no está autorizada.",
+        prohibido: "El servidor rechazó la solicitud por falta de permisos.",
+        servidor: "Cloudflare Worker encontró un error interno al procesar la solicitud.",
+        gateway: "Cloudflare recibió una respuesta inválida del servicio de correo.",
+        caido: "El servicio de correo no está disponible temporalmente.",
+        cf520: "Cloudflare recibió un error desconocido del servidor.",
+        cf521: "El servidor de origen rechazó la conexión.",
+        cf522: "Cloudflare no pudo establecer conexión con el servidor de origen.",
+        cf523: "Cloudflare no pudo encontrar el servidor de origen.",
+        cf524: "El servidor tardó demasiado en responder a Cloudflare.",
+        cf525: "Falló la negociación SSL entre Cloudflare y el servidor.",
+        cf526: "Cloudflare detectó un certificado SSL inválido.",
+        desconocido: "Ocurrió un error inesperado al enviar tu solicitud.",
+
+        mensajesApi: {
+            "Todos los campos son obligatorios.": "Todos los campos son obligatorios.",
+            "Los datos enviados tienen un formato incorrecto.": "Los datos enviados tienen un formato incorrecto.",
+            "Los campos no pueden estar vacíos.": "Los campos no pueden estar vacíos.",
+            "El nombre no puede superar los 100 caracteres.": "El nombre no puede superar los 100 caracteres.",
+            "El correo electrónico es demasiado largo.": "El correo electrónico es demasiado largo.",
+            "La descripción del proyecto no puede superar los 3000 caracteres.": "La descripción del proyecto no puede superar los 3000 caracteres.",
+            "El correo electrónico no es válido.": "El correo electrónico no es válido.",
+            "El servicio seleccionado no es válido.": "El servicio seleccionado no es válido.",
+            "No se pudo enviar el correo. Intentá nuevamente más tarde.": "No se pudo enviar el correo. Intentá nuevamente más tarde.",
+            "Demasiadas solicitudes. Intentalo más tarde.": "Demasiadas solicitudes. Intentalo más tarde.",
+            "La ruta solicitada no existe.": "La ruta solicitada no existe.",
+            "Los datos enviados superan el tamaño permitido.": "Los datos enviados superan el tamaño permitido.",
+            "El formato de los datos enviados no es válido.": "El formato de los datos enviados no es válido.",
+            "Ocurrió un error interno al procesar tu solicitud.": "Ocurrió un error interno al procesar tu solicitud.",
+            "Ocurrió un error inesperado en el servidor.": "Ocurrió un error inesperado en el servidor."
+        }
+    },
+
+    en: {
+        timeout: "The server took too long to respond. Please try again.",
+        conexion: "Could not connect to Cloudflare. Check your connection or try again later.",
+        cors: "The connection to the API could not be completed. There may be a CORS configuration issue.",
+        ruta: "The contact route does not exist. Check the backend configuration.",
+        metodo: "The server does not allow this request method.",
+        limite: "Too many requests. Please wait before trying again.",
+        datos: "The submitted data is invalid. Check the form fields.",
+        tamano: "The request exceeds the allowed size.",
+        noAutorizado: "The request is not authorized.",
+        prohibido: "The server rejected the request due to insufficient permissions.",
+        servidor: "The Cloudflare Worker encountered an internal error while processing the request.",
+        gateway: "Cloudflare received an invalid response from the email service.",
+        caido: "The email service is temporarily unavailable.",
+        cf520: "Cloudflare received an unknown server error.",
+        cf521: "The origin server refused the connection.",
+        cf522: "Cloudflare could not establish a connection to the origin server.",
+        cf523: "Cloudflare could not reach the origin server.",
+        cf524: "The origin server took too long to respond to Cloudflare.",
+        cf525: "The SSL handshake between Cloudflare and the server failed.",
+        cf526: "Cloudflare detected an invalid SSL certificate.",
+        desconocido: "An unexpected error occurred while sending your request.",
+
+        mensajesApi: {
+            "Todos los campos son obligatorios.": "All fields are required.",
+            "Los datos enviados tienen un formato incorrecto.": "The submitted data has an incorrect format.",
+            "Los campos no pueden estar vacíos.": "Fields cannot be empty.",
+            "El nombre no puede superar los 100 caracteres.": "The name cannot exceed 100 characters.",
+            "El correo electrónico es demasiado largo.": "The email address is too long.",
+            "La descripción del proyecto no puede superar los 3000 caracteres.": "The project description cannot exceed 3000 characters.",
+            "El correo electrónico no es válido.": "The email address is invalid.",
+            "El servicio seleccionado no es válido.": "The selected service is invalid.",
+            "No se pudo enviar el correo. Intentá nuevamente más tarde.": "The email could not be sent. Please try again later.",
+            "Demasiadas solicitudes. Intentalo más tarde.": "Too many requests. Please try again later.",
+            "La ruta solicitada no existe.": "The requested route does not exist.",
+            "Los datos enviados superan el tamaño permitido.": "The submitted data exceeds the allowed size.",
+            "El formato de los datos enviados no es válido.": "The submitted data format is invalid.",
+            "Ocurrió un error interno al procesar tu solicitud.": "An internal error occurred while processing your request.",
+            "Ocurrió un error inesperado en el servidor.": "An unexpected server error occurred."
+        }
+    }
+};
+
+export default translations;

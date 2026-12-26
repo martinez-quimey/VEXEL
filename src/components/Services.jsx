@@ -1,5 +1,5 @@
 
-import translations from "../Services/translations";
+import translations from "../Services/translations/translationsServicios";
 import "../Styles/Services.css";
 
 function Servicios({ language }) {

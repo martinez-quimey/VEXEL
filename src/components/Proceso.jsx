@@ -1,5 +1,5 @@
 
-import translations from "../Services/translations";
+import translations from "../Services/translations/translationsProceso";
 
 import "../Styles/Proceso.css";
 

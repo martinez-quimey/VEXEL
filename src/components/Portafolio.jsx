@@ -2,7 +2,7 @@
 import { useState } from "react";
 
 import portafolio from "../Services/Portafolio";
-import translations from "../Services/translations";
+import translations from "../Services/translations/translationsPortafolio";
 
 import "../Styles/Portafolio.css";
 
